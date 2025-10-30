@@ -1,6 +1,4 @@
-Based on your request, here is a comprehensive overview (review) of the provided source material, which constitutes the Call for Papers for the 2025 IEEE Conference on Network Functions Virtualization & Software Defined Networks (IEEE NFV-SDN 2025).
-
-***
+[FILE Journal](https://nfvsdn2025.ieee-nfvsdn.org/sites/nfvsdn2025.ieee-nfvsdn.org/files/NFVSDN2025_CFP_draft2_FINAL_v1.pdf)
 
 ## Overview of the 2025 IEEE Conference on Network Functions Virtualization & Software Defined Networks (IEEE NFV-SDN 2025)
 
